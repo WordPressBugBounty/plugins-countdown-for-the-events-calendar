@@ -3,9 +3,9 @@ Contributors: narinder-singh, satindersingh, coolplugins, eventscalendaraddons
 Donate link: https://donate.stripe.com/5kQdR92iBevO75WbPm6c00i
 Tags: event countdown, countdown, countdown timer, the events calendar, event calendar
 Requires at least: 6.3
-Tested up to: 7.1
-Requires PHP: 7.2
-Stable tag: 2.0.2
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 2.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,11 @@ Please report security bugs found in the source code of this plugin through the 
 4. Event Countdown Gutenberg block, with all its controls in the block sidebar.
 
 == Changelog ==
+
+= 2.0.3 | Dec 14, 2026 =
+* Updated: The Bricks Builder and Events Shortcode walkthrough videos.
+* Tested upto: The Events Calendar version 6.18.6.
+* Tested upto: WordPress version 7.2.
 
 = 2.0.2 | Nov 05, 2026 =
 * Improved: Dashboard Improvements.
